@@ -1,0 +1,12 @@
+.venv/
+.venv312/
+venv/
+.git/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/
+notebooks/
+reports/
+requirements-dev.txt 
