@@ -116,7 +116,7 @@ Price Prediction:
   "Color": "White",
   "Options": "Full",
   "Engine_Size": 2.5,
-  "Fuel_Type": ""Gas",
+  "Fuel_Type": "Gas",
   "Gear_Type": "Automatic",
   "Mileage": 80000,
   "Region": "Riyadh"
