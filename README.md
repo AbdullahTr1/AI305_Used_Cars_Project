@@ -123,7 +123,7 @@ The application was tested using PowerShell HTTP requests.
 Both prediction endpoints returned successful HTTP 200 responses.
 ## Team Members
 - Abdullah Mouner Trabulsi
-- Riyadh Raed Alsulami
+- Riyadh Mohammed Alkurdi
 ## Course Information
 **Course:** AI305 – Introduction to Machine Learning
 **Semester:** Fall 2026
