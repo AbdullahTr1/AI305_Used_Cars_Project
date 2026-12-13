@@ -75,6 +75,11 @@ Windows PowerShell:
 ```bash
 pip install -r requirements.txt
 ```
+For running the Jupyter notebooks, install the development dependencies:
+
+```bash
+pip install -r requirements-dev.txt
+```
 ## Running with Docker
 ### 1. Build the Docker Image
 
@@ -111,7 +116,7 @@ Price Prediction:
   "Color": "White",
   "Options": "Full",
   "Engine_Size": 2.5,
-  "Fuel_Type": "Gasoline",
+  "Fuel_Type": ""Gas",
   "Gear_Type": "Automatic",
   "Mileage": 80000,
   "Region": "Riyadh"
